@@ -1,0 +1,24 @@
+CARPETA DE IMÁGENES — MURTA ATELIER
+=====================================
+
+Coloca aquí las fotos reales del local.
+Luego reemplaza los placeholders en index.html con etiquetas <img>.
+
+Imágenes sugeridas:
+  hero.jpg              — Foto principal del local o platos (mínimo 1920×1080)
+  experiencia.jpg       — Interior o ambiente cálido del local (3:4)
+  desayunos.jpg         — Desayuno completo con café (5:4)
+  almuerzos.jpg         — Plato del día o almuerzo (5:4)
+  tortas.jpg            — Torta o postre artesanal (5:4)
+  tardes.jpg            — Mesa o ambiente de tarde (5:4)
+  torta-encargo.jpg     — Torta de encargo especial (1:1)
+  galeria-interior.jpg  — Interior del local (2:2 referencial)
+  galeria-cafe.jpg      — Café de especialidad (1:1)
+  galeria-torta.jpg     — Torta artesanal (1:1)
+  galeria-almuerzo.jpg  — Plato del día (1:1)
+  galeria-desayuno.jpg  — Mesa con desayuno (1:2 referencial)
+  galeria-jugo.jpg      — Jugo natural (1:1)
+  galeria-ambiente.jpg  — Ambiente general (2:1 referencial)
+  galeria-detalle.jpg   — Detalle decorativo (1:1)
+
+Formato recomendado: JPG o WebP, máximo 500KB por imagen.

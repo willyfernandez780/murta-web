@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Murta Atelier — Cafetería de barrio en Ciudad Satélite, Maipú. Desayunos con café de especialidad, almuerzos caseros, tortas y tartas por encargo.">
+  <meta name="theme-color" content="#2E2A26">
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Murta Atelier — Cafetería en Ciudad Satélite">
+  <meta property="og:description" content="Desayunos, almuerzos, café y tortas con encanto en Ciudad Satélite, Maipú.">
+  <meta property="og:type"        content="website">
+
+  <title>Murta Atelier — Cafetería en Ciudad Satélite, Maipú</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Menú principal">
+  <div class="navbar__container">
+
+    <a href="#inicio" class="navbar__brand">
+      <span class="navbar__brand-text">Murta Atelier</span>
+    </a>
+
+    <ul class="navbar__links" id="navLinks">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#experiencia">Nuestra experiencia</a></li>
+      <li><a href="#carta">Carta</a></li>
+      <li><a href="#pedidos">Tortas y Tartas</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#ubicacion">Ubicación</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+
+    <div class="navbar__right">
+      <a href="#" data-wa="Hola Murta! Quiero reservar una mesa 😊" class="btn btn--outline-light navbar__cta">
+        <!-- WhatsApp icon -->
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.133.558 4.13 1.535 5.86L.057 23.176a.75.75 0 00.92.92l5.317-1.48A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.97 0-3.81-.536-5.388-1.47l-.387-.23-4.007 1.115 1.08-3.938-.251-.403A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Reservar / WhatsApp
+      </a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- ===================== HERO ===================== -->
+<section id="inicio" class="hero">
+
+  <div class="hero__bg">
+    <!-- REEMPLAZAR: cambiar por <img src="img/hero.jpg" alt="Interior Murta Atelier"> -->
+    <div class="hero__img"></div>
+    <div class="hero__overlay"></div>
+  </div>
+
+  <!-- Decoración botánica -->
+  <svg class="hero__botanical" viewBox="0 0 200 440" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M100 430 C100 340 78 280 58 218 C38 156 22 124 32 82 C42 40 72 18 100 8" stroke="white" stroke-width="1.4" fill="none"/>
+    <path d="M58 218 C38 196 16 188 8 172 C2 160 8 144 24 142" stroke="white" stroke-width="1" fill="none"/>
+    <ellipse cx="8" cy="168" rx="14" ry="9" fill="white" transform="rotate(-28 8 168)"/>
+    <path d="M72 280 C52 268 28 272 14 260 C4 250 8 234 22 231" stroke="white" stroke-width="1" fill="none"/>
+    <ellipse cx="14" cy="258" rx="16" ry="10" fill="white" transform="rotate(-18 14 258)"/>
+    <path d="M90 155 C112 134 136 122 150 108" stroke="white" stroke-width="1" fill="none"/>
+    <ellipse cx="152" cy="106" rx="12" ry="7" fill="white" transform="rotate(18 152 106)"/>
+    <path d="M78 340 C96 320 118 310 132 298" stroke="white" stroke-width="1" fill="none"/>
+    <ellipse cx="134" cy="296" rx="11" ry="7" fill="white" transform="rotate(14 134 296)"/>
+  </svg>
+
+  <div class="hero__content container">
+    <p class="hero__eyebrow fade-up">Cafetería · Ciudad Satélite · Maipú</p>
+    <h1 class="hero__title fade-up d1">Murta<br><em>Atelier</em></h1>
+    <p class="hero__subtitle fade-up d2">Un rincón para disfrutar con calma</p>
+    <p class="hero__desc fade-up d3">Desayunos, almuerzos, café de especialidad, tortas y momentos especiales en Ciudad Satélite.</p>
+    <div class="hero__ctas fade-up d4">
+      <a href="#carta" class="btn btn--light">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/></svg>
+        Ver carta
+      </a>
+      <a href="#" data-wa="Hola Murta! Quiero hacer un pedido 🍰" class="btn btn--outline-light">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.133.558 4.13 1.535 5.86L.057 23.176a.75.75 0 00.92.92l5.317-1.48A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.97 0-3.81-.536-5.388-1.47l-.387-.23-4.007 1.115 1.08-3.938-.251-.403A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Pedir por WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <i class="hero__scroll-line"></i>
+    <span>Scroll</span>
+  </div>
+
+</section>
+
+
+<!-- ===================== EXPERIENCIA ===================== -->
+<section id="experiencia" class="section section--white">
+  <div class="container">
+    <div class="experiencia__inner">
+
+      <!-- Texto y pilares -->
+      <div class="experiencia__content">
+        <span class="section__tag fade-up">Nuestra historia</span>
+        <h2 class="section__title fade-up d1">Más que una cafetería,<br><em>un espacio para detenerse</em></h2>
+        <div class="divider fade-up d1"></div>
+        <p class="experiencia__text fade-up d2">
+          En Murta creemos que una cafetería no es solo un lugar para comer, sino un espacio
+          para detenerse, compartir y disfrutar. Cada detalle —desde el café hasta la presentación
+          de nuestros platos— busca crear una experiencia cálida, rica y memorable. Somos la
+          cafetería del barrio que querías tener cerca.
+        </p>
+
+        <div class="pillars">
+          <div class="pillar fade-up d2">
+            <div class="pillar__icon">
+              <!-- Coffee -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 010 8h-1"/><path d="M3 8h14v9a4 4 0 01-4 4H7a4 4 0 01-4-4V8z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+            </div>
+            <div>
+              <p class="pillar__title">Desayunos y café</p>
+              <p class="pillar__desc">Café de especialidad, jugos naturales y platos con mucho cariño</p>
+            </div>
+          </div>
+
+          <div class="pillar fade-up d3">
+            <div class="pillar__icon">
+              <!-- Utensils -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 002-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 00-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg>
+            </div>
+            <div>
+              <p class="pillar__title">Almuerzos caseros</p>
+              <p class="pillar__desc">Menú del día, completo y ejecutivo con sabor de casa</p>
+            </div>
+          </div>
+
+          <div class="pillar fade-up d2">
+            <div class="pillar__icon">
+              <!-- Cake -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 00-2-2H6a2 2 0 00-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2 1 2 1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4a1 1 0 000 2 1 1 0 000-2z"/><path d="M12 2a1 1 0 000 2 1 1 0 000-2z"/><path d="M17 4a1 1 0 000 2 1 1 0 000-2z"/></svg>
+            </div>
+            <div>
+              <p class="pillar__title">Tortas por encargo</p>
+              <p class="pillar__desc">Artesanales, con opciones sin azúcar, keto y sin gluten</p>
+            </div>
+          </div>
+
+          <div class="pillar fade-up d3">
+            <div class="pillar__icon">
+              <!-- Heart/Home -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div>
+              <p class="pillar__title">Ambiente acogedor</p>
+              <p class="pillar__desc">Un espacio lindo, luminoso y lleno de buena energía</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Imagen visual -->
+      <div class="experiencia__visual fade-up d2">
+        <div class="exp-img">
+          <!-- REEMPLAZAR: <img src="img/experiencia.jpg" alt="Interior Murta Atelier"> -->
+          <span class="exp-img-label">Foto del interior o ambiente del local</span>
+        </div>
+        <div class="exp-badge">
+          <div class="exp-badge__icon">☕</div>
+          <div class="exp-badge__text">
+            <strong>Café de especialidad</strong>
+            <span>Cada taza, con dedicación</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== OFERTA ===================== -->
+<section id="oferta" class="section">
+  <div class="container">
+    <header class="section__header">
+      <span class="section__tag fade-up">Lo que encontrarás</span>
+      <h2 class="section__title fade-up d1">Todo lo que necesitas<br><em>en un solo lugar</em></h2>
+      <div class="divider"></div>
+      <p class="section__subtitle fade-up d2">Desde el primer café de la mañana hasta la tarde, Murta tiene algo especial para ofrecerte.</p>
+    </header>
+
+    <div class="oferta__grid">
+
+      <article class="oferta-card fade-up">
+        <div class="oferta-card__img">
+          <!-- REEMPLAZAR: <img src="img/desayunos.jpg" alt="Desayunos Murta"> -->
+          <span class="oferta-card__img-label">Foto de desayuno / café</span>
+        </div>
+        <div class="oferta-card__body">
+          <div class="oferta-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 010 8h-1"/><path d="M3 8h14v9a4 4 0 01-4 4H7a4 4 0 01-4-4V8z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+          </div>
+          <h3 class="oferta-card__title">Desayunos</h3>
+          <ul class="oferta-card__items">
+            <li>Café de especialidad (espresso, latte, filter)</li>
+            <li>Jugos naturales y smoothies</li>
+            <li>Tostadas artesanales con coberturas</li>
+            <li>Opciones dulces y saladas</li>
+            <li>Yogurt con granola y frutas</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="oferta-card fade-up d1">
+        <div class="oferta-card__img">
+          <!-- REEMPLAZAR: <img src="img/almuerzos.jpg" alt="Almuerzos Murta"> -->
+          <span class="oferta-card__img-label">Foto de almuerzo / plato del día</span>
+        </div>
+        <div class="oferta-card__body">
+          <div class="oferta-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 002-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 00-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg>
+          </div>
+          <h3 class="oferta-card__title">Almuerzos</h3>
+          <ul class="oferta-card__items">
+            <li>Menú del día (plato + bebida)</li>
+            <li>Menú completo (con sopa y postre)</li>
+            <li>Menú ejecutivo premium</li>
+            <li>Ensaladas y opciones ligeras</li>
+            <li>Cocina casera, con alma de hogar</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="oferta-card fade-up d2">
+        <div class="oferta-card__img">
+          <!-- REEMPLAZAR: <img src="img/tortas.jpg" alt="Tortas y Tartas Murta"> -->
+          <span class="oferta-card__img-label">Foto de torta / postre artesanal</span>
+        </div>
+        <div class="oferta-card__body">
+          <div class="oferta-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 00-2-2H6a2 2 0 00-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2 1 2 1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4a1 1 0 000 2"/><path d="M12 2a1 1 0 000 2"/><path d="M17 4a1 1 0 000 2"/></svg>
+          </div>
+          <h3 class="oferta-card__title">Tortas y Tartas</h3>
+          <ul class="oferta-card__items">
+            <li>Kuchen sureño, pie de limón y maracuyá</li>
+            <li>Cheesecakes y tartaletas</li>
+            <li>Pedidos especiales por encargo</li>
+            <li>Opciones sin azúcar / keto / sin gluten</li>
+            <li>Ideal para celebraciones y regalos</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="oferta-card fade-up d3">
+        <div class="oferta-card__img">
+          <!-- REEMPLAZAR: <img src="img/tardes.jpg" alt="Tardes en Murta"> -->
+          <span class="oferta-card__img-label">Foto de mesa / ambiente de tarde</span>
+        </div>
+        <div class="oferta-card__body">
+          <div class="oferta-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 10v12"/><path d="M12 10C8.5 5.5 6 3 6 3h12s-2.5 2.5-6 7z"/></svg>
+          </div>
+          <h3 class="oferta-card__title">Cócteles y Tardes</h3>
+          <ul class="oferta-card__items">
+            <li>Ambiente relajado para cortar la semana</li>
+            <li>Bebidas especiales y combinados</li>
+            <li>Picoteos y tablas para compartir</li>
+            <li>Postres de la tarde con café</li>
+            <li>Espacio íntimo y acogedor</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== CARTA DESTACADA ===================== -->
+<section id="carta" class="section section--white">
+  <div class="container">
+    <header class="section__header">
+      <span class="section__tag fade-up">Nuestra carta</span>
+      <h2 class="section__title fade-up d1">Lo que más<br><em>nos piden</em></h2>
+      <div class="divider"></div>
+      <p class="section__subtitle fade-up d2">Una selección cuidada de lo mejor de Murta. Escribiéndonos también puedes conocer la carta completa del día.</p>
+    </header>
+
+    <div class="carta__grid">
+
+      <!-- Bloque Almuerzos -->
+      <div class="carta-block fade-up">
+        <span class="carta-block__tag">Almuerzos</span>
+        <h3 class="carta-block__title">Menú del día</h3>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Menú del Día</span>
+            <span class="menu-item__price">$6.500</span>
+          </div>
+          <p class="menu-item__desc">Plato principal a elección + jugo natural o bebida</p>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Menú Completo</span>
+            <span class="menu-item__price">$9.500</span>
+          </div>
+          <p class="menu-item__desc">Incluye todo lo del menú del día, más:</p>
+          <div class="menu-includes">
+            Pan con pebre · Sopa o crema · Ensalada · Postre
+          </div>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Menú Ejecutivo</span>
+            <span class="menu-item__price">$14.500</span>
+          </div>
+          <p class="menu-item__desc">La experiencia Murta completa:</p>
+          <div class="menu-includes">
+            Pan con pebre · Sopa o crema · Ensalada · Fondo a elección · Jugo natural · Postre o café
+          </div>
+        </div>
+
+        <div class="badge-row" style="margin-top:18px;">
+          <span class="badge badge--green-lt">Lunes a viernes</span>
+          <span class="badge badge--dark">Cocina casera</span>
+        </div>
+      </div>
+
+      <!-- Bloque Tortas — premium dark -->
+      <div class="carta-block carta-block--premium fade-up d1">
+        <span class="carta-block__tag">Tortas y Tartas</span>
+        <h3 class="carta-block__title">Delicias artesanales</h3>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Kuchen Sureño de Frambuesa</span>
+          </div>
+          <p class="menu-item__desc">Receta tradicional, masa fina, relleno generoso</p>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Kuchen de Nuez</span>
+          </div>
+          <p class="menu-item__desc">Textura crujiente, sabor profundo y equilibrado</p>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Pie de Limón</span>
+          </div>
+          <p class="menu-item__desc">Base crocante, crema sedosa, merengue dorado</p>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Pie de Maracuyá</span>
+          </div>
+          <p class="menu-item__desc">Tropical, fresco y perfectamente ácido</p>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Cheesecake & Tartaletas</span>
+          </div>
+          <p class="menu-item__desc">Según disponibilidad del día</p>
+        </div>
+
+        <div class="badge-row" style="margin-top:18px;">
+          <span class="badge badge--white">Disponible todo el día</span>
+          <span class="badge badge--white">Por encargo</span>
+        </div>
+      </div>
+
+      <!-- Bloque Sin azúcar / Keto — green -->
+      <div class="carta-block carta-block--green fade-up d2">
+        <span class="carta-block__tag">Opciones especiales</span>
+        <h3 class="carta-block__title">Sin azúcar · Keto · Sin gluten</h3>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Kuchen Mixto Sin Azúcar</span>
+          </div>
+          <p class="menu-item__desc">El mismo sabor de siempre, adaptado para ti</p>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Cheesecake Keto</span>
+          </div>
+          <p class="menu-item__desc">Base de almendras, relleno cremoso sin carbohidratos</p>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Tartaleta Sin Gluten</span>
+          </div>
+          <p class="menu-item__desc">Masa alternativa, rellenos de temporada</p>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-item__header">
+            <span class="menu-item__name">Pie de Limón Sin Azúcar</span>
+          </div>
+          <p class="menu-item__desc">Cremoso, refrescante y apto para dietas</p>
+        </div>
+
+        <div class="badge-row" style="margin-top:18px;">
+          <span class="badge badge--white">Pedido previo</span>
+          <span class="badge badge--white">Consultar disponibilidad</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="carta__cta fade-up">
+      <a href="#" data-wa="Hola Murta! Me gustaría consultar la carta completa 🍽️" class="btn btn--primary">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.133.558 4.13 1.535 5.86L.057 23.176a.75.75 0 00.92.92l5.317-1.48A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.97 0-3.81-.536-5.388-1.47l-.387-.23-4.007 1.115 1.08-3.938-.251-.403A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Ver pedidos por WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===================== PEDIDOS ESPECIALES ===================== -->
+<section id="pedidos" class="section">
+  <div class="container">
+    <div class="pedidos__inner">
+
+      <!-- Imagen -->
+      <div class="pedidos__visual fade-up">
+        <div class="pedidos__img">
+          <!-- REEMPLAZAR: <img src="img/torta-encargo.jpg" alt="Torta por encargo Murta"> -->
+          <span class="pedidos__img-label">Foto de torta o tarta artesanal de encargo</span>
+        </div>
+        <span class="pedidos__pill">✦ Pedidos especiales</span>
+      </div>
+
+      <!-- Contenido -->
+      <div class="pedidos__content">
+        <span class="section__tag fade-up">Encargos personalizados</span>
+        <h2 class="section__title fade-up d1">Haz tu pedido<br><em>especial</em></h2>
+        <div class="divider fade-up d1" style="margin-left:0;"></div>
+
+        <ul class="pedidos__list fade-up d2">
+          <li>Tortas, tartas y cheesecakes preparados con dedicación</li>
+          <li>Pedidos con anticipación mínima de 48 horas</li>
+          <li>Productos 100% artesanales, sin conservantes</li>
+          <li>Opciones clásicas, sin azúcar, keto y sin gluten</li>
+          <li>Ideal para celebraciones, reuniones y regalos especiales</li>
+          <li>Personalización según tus necesidades y gustos</li>
+        </ul>
+
+        <div class="pedidos__box fade-up d3">
+          <p class="pedidos__box-title">Haz tu pedido especial</p>
+          <p class="pedidos__box-text">
+            "Tortas, tartas y cheesecakes preparados con dedicación y reserva previa. Cada preparación lleva el sello Murta: cariño, buen gusto y detalle."
+          </p>
+          <div class="pedidos__ctas">
+            <a href="#" data-wa="Hola Murta! Quiero encargar una torta/tarta 🎂" class="btn btn--wa">
+              <svg viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.133.558 4.13 1.535 5.86L.057 23.176a.75.75 0 00.92.92l5.317-1.48A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.97 0-3.81-.536-5.388-1.47l-.387-.23-4.007 1.115 1.08-3.938-.251-.403A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+              Encargar ahora
+            </a>
+            <a href="#carta" class="btn btn--outline">Ver carta de tortas</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== GALERÍA ===================== -->
+<section id="galeria" class="section galeria">
+  <div class="container">
+    <header class="section__header">
+      <span class="section__tag fade-up">Galería</span>
+      <h2 class="section__title fade-up d1">Un vistazo al<br><em>mundo Murta</em></h2>
+      <div class="divider"></div>
+      <p class="section__subtitle fade-up d2">Cada foto cuenta una historia. Cada visita, una nueva.</p>
+    </header>
+  </div>
+
+  <div class="container">
+    <div class="galeria__grid">
+
+      <div class="galeria-item galeria-item--large fade-up" aria-label="Interior del local">
+        <div class="galeria-item__bg"></div>
+        <!-- REEMPLAZAR: <img src="img/galeria-interior.jpg" alt="Interior Murta Atelier"> -->
+        <div class="galeria-item__overlay">
+          <span class="galeria-item__label">Interior del local</span>
+        </div>
+      </div>
+
+      <div class="galeria-item fade-up d1" aria-label="Café de especialidad">
+        <div class="galeria-item__bg"></div>
+        <!-- REEMPLAZAR: <img src="img/galeria-cafe.jpg" alt="Café Murta"> -->
+        <div class="galeria-item__overlay">
+          <span class="galeria-item__label">Café de especialidad</span>
+        </div>
+      </div>
+
+      <div class="galeria-item fade-up d2" aria-label="Torta artesanal">
+        <div class="galeria-item__bg"></div>
+        <!-- REEMPLAZAR: <img src="img/galeria-torta.jpg" alt="Torta Murta"> -->
+        <div class="galeria-item__overlay">
+          <span class="galeria-item__label">Torta artesanal</span>
+        </div>
+      </div>
+
+      <div class="galeria-item fade-up d1" aria-label="Plato del día">
+        <div class="galeria-item__bg"></div>
+        <!-- REEMPLAZAR: <img src="img/galeria-almuerzo.jpg" alt="Almuerzo Murta"> -->
+        <div class="galeria-item__overlay">
+          <span class="galeria-item__label">Plato del día</span>
+        </div>
+      </div>
+
+      <div class="galeria-item galeria-item--tall fade-up d2" aria-label="Mesa con desayuno">
+        <div class="galeria-item__bg"></div>
+        <!-- REEMPLAZAR: <img src="img/galeria-desayuno.jpg" alt="Desayuno Murta"> -->
+        <div class="galeria-item__overlay">
+          <span class="galeria-item__label">Mesa con desayuno</span>
+        </div>
+      </div>
+
+      <div class="galeria-item fade-up d3" aria-label="Jugo natural">
+        <div class="galeria-item__bg"></div>
+        <!-- REEMPLAZAR: <img src="img/galeria-jugo.jpg" alt="Jugo natural Murta"> -->
+        <div class="galeria-item__overlay">
+          <span class="galeria-item__label">Jugos naturales</span>
+        </div>
+      </div>
+
+      <div class="galeria-item galeria-item--wide fade-up d1" aria-label="Ambiente del local">
+        <div class="galeria-item__bg"></div>
+        <!-- REEMPLAZAR: <img src="img/galeria-ambiente.jpg" alt="Ambiente Murta"> -->
+        <div class="galeria-item__overlay">
+          <span class="galeria-item__label">Ambiente y decoración</span>
+        </div>
+      </div>
+
+      <div class="galeria-item fade-up d2" aria-label="Detalle decorativo">
+        <div class="galeria-item__bg"></div>
+        <!-- REEMPLAZAR: <img src="img/galeria-detalle.jpg" alt="Detalle Murta"> -->
+        <div class="galeria-item__overlay">
+          <span class="galeria-item__label">Detalles del espacio</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container" style="text-align:center; margin-top: 44px;">
+    <a href="https://instagram.com/murta.atelier" target="_blank" rel="noopener" class="btn btn--outline-light">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      Ver más en Instagram
+    </a>
+  </div>
+
+</section>
+
+
+<!-- ===================== RESEÑAS ===================== -->
+<section id="resenas" class="section section--white">
+  <div class="container">
+    <header class="section__header">
+      <span class="section__tag fade-up">La comunidad Murta</span>
+      <h2 class="section__title fade-up d1">Por qué la gente<br><em>vuelve a Murta</em></h2>
+      <div class="divider"></div>
+    </header>
+
+    <div class="resenas__grid">
+
+      <article class="resena-card fade-up">
+        <div class="resena-card__stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="resena-card__text">"El ambiente es increíble. Las mesas lindas, la decoración cálida, y el café delicioso. Me senté sola y me quedé dos horas sin darme cuenta."</p>
+        <p class="resena-card__author">— Cliente habitual · Ciudad Satélite</p>
+      </article>
+
+      <article class="resena-card fade-up d1">
+        <div class="resena-card__stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="resena-card__text">"El kuchen de nuez es lo mejor que he comido. Y el almuerzo, muy completo. Definitivamente el mejor lugar de Maipú para almorzar tranquilo."</p>
+        <p class="resena-card__author">— Vecino de Maipú · Google</p>
+      </article>
+
+      <article class="resena-card fade-up d2">
+        <div class="resena-card__stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="resena-card__text">"Encargué una torta de cumpleaños sin azúcar y quedé maravillada. No se nota que es sin azúcar, estaba riquísima. La presentación, de revista."</p>
+        <p class="resena-card__author">— Cliente de encargo · Instagram</p>
+      </article>
+
+    </div>
+
+    <!-- Valores de marca -->
+    <div class="brand-values">
+      <div class="brand-value fade-up">Ambiente acogedor</div>
+      <div class="brand-value fade-up d1">Platos ricos</div>
+      <div class="brand-value fade-up d2">Cafetería bonita</div>
+      <div class="brand-value fade-up d3">Almuerzos caseros</div>
+      <div class="brand-value fade-up d4">Tortas deliciosas</div>
+      <div class="brand-value fade-up d5">Experiencia cálida</div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===================== UBICACIÓN ===================== -->
+<section id="ubicacion" class="section">
+  <div class="container">
+    <div class="ubicacion__inner">
+
+      <!-- Info -->
+      <div class="ubicacion__content">
+        <span class="section__tag fade-up">Encuéntranos</span>
+        <h2 class="section__title fade-up d1">Estamos en<br><em>Ciudad Satélite</em></h2>
+        <div class="divider fade-up d1" style="margin-left:0;"></div>
+
+        <div class="ubicacion__details fade-up d2">
+
+          <div class="ubi-detail">
+            <div class="ubi-detail__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="ubi-detail__label">Dirección</span>
+              <p class="ubi-detail__text">
+                Alcalde José Luis Infante Larraín 1446<br>
+                Ciudad Satélite, Maipú, Santiago<br>
+                <em style="font-size:.78rem; color: var(--brown);">* Confirmar número exacto próximamente</em>
+              </p>
+            </div>
+          </div>
+
+          <div class="ubi-detail">
+            <div class="ubi-detail__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <span class="ubi-detail__label">Horario</span>
+              <p class="ubi-detail__text">
+                Martes a viernes: 8:00 – 18:00<br>
+                Sábado y domingo: 9:00 – 17:00<br>
+                Lunes: cerrado
+              </p>
+            </div>
+          </div>
+
+          <div class="ubi-detail">
+            <div class="ubi-detail__icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.133.558 4.13 1.535 5.86L.057 23.176a.75.75 0 00.92.92l5.317-1.48A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.97 0-3.81-.536-5.388-1.47l-.387-.23-4.007 1.115 1.08-3.938-.251-.403A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            </div>
+            <div>
+              <span class="ubi-detail__label">WhatsApp</span>
+              <p class="ubi-detail__text">
+                <a href="#" data-wa="Hola Murta! Quiero consultar algo 😊">+56 9 XXXX XXXX</a><br>
+                (Reemplazar con número real)
+              </p>
+            </div>
+          </div>
+
+          <div class="ubi-detail">
+            <div class="ubi-detail__icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </div>
+            <div>
+              <span class="ubi-detail__label">Instagram</span>
+              <p class="ubi-detail__text">
+                <a href="https://instagram.com/murta.atelier" target="_blank" rel="noopener">@murta.atelier</a>
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="ubicacion__ctas fade-up d3">
+          <a href="https://maps.google.com/?q=Alcalde+José+Luis+Infante+Larraín+1446+Ciudad+Satélite+Maipú" target="_blank" rel="noopener" class="btn btn--primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Cómo llegar
+          </a>
+          <a href="#" data-wa="Hola Murta! Quiero hacer una consulta 😊" class="btn btn--outline-green">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:15px;height:15px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.133.558 4.13 1.535 5.86L.057 23.176a.75.75 0 00.92.92l5.317-1.48A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.97 0-3.81-.536-5.388-1.47l-.387-.23-4.007 1.115 1.08-3.938-.251-.403A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            Hablar por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Mapa -->
+      <div class="ubicacion__map fade-up d2">
+        <!--
+          PARA ACTIVAR EL MAPA:
+          1. Ve a Google Maps → busca la dirección exacta
+          2. Comparte → Insertar mapa → copia el <iframe>
+          3. Reemplaza el div.map-placeholder con ese <iframe>
+        -->
+        <div class="map-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <p>Insertar aquí el mapa de<br>Google Maps<br><strong>Alcalde J.L. Infante Larraín 1446</strong></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== FOOTER ===================== -->
+<footer id="contacto" class="footer">
+  <div class="container">
+
+    <div class="footer__top">
+
+      <!-- Marca -->
+      <div>
+        <span class="footer__brand-name">Murta Atelier</span>
+        <p class="footer__brand-tagline">
+          "Café, almuerzos y momentos especiales<br>en Ciudad Satélite."
+        </p>
+        <div class="footer__social">
+          <a href="https://instagram.com/murta.atelier" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" data-wa="Hola Murta!" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.133.558 4.13 1.535 5.86L.057 23.176a.75.75 0 00.92.92l5.317-1.48A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.97 0-3.81-.536-5.388-1.47l-.387-.23-4.007 1.115 1.08-3.938-.251-.403A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Links rápidos -->
+      <div>
+        <span class="footer__col-title">Menú</span>
+        <nav class="footer__links">
+          <a href="#inicio">Inicio</a>
+          <a href="#experiencia">Nuestra experiencia</a>
+          <a href="#carta">Carta</a>
+          <a href="#pedidos">Tortas y Tartas</a>
+          <a href="#galeria">Galería</a>
+          <a href="#ubicacion">Ubicación</a>
+        </nav>
+      </div>
+
+      <!-- Horario -->
+      <div>
+        <span class="footer__col-title">Horario</span>
+        <div class="footer__links" style="gap:8px;">
+          <span style="font-size:.875rem; color:rgba(255,255,255,.58);">Mar – Vie: 8:00 – 18:00</span>
+          <span style="font-size:.875rem; color:rgba(255,255,255,.58);">Sáb – Dom: 9:00 – 17:00</span>
+          <span style="font-size:.875rem; color:rgba(255,255,255,.38);">Lunes: cerrado</span>
+        </div>
+      </div>
+
+      <!-- Contacto -->
+      <div>
+        <span class="footer__col-title">Contacto</span>
+        <div class="footer__contact">
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="footer__contact-text">Alcalde J.L. Infante Larraín 1446<br>Ciudad Satélite, Maipú</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:15px;height:15px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.133.558 4.13 1.535 5.86L.057 23.176a.75.75 0 00.92.92l5.317-1.48A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.97 0-3.81-.536-5.388-1.47l-.387-.23-4.007 1.115 1.08-3.938-.251-.403A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            <span class="footer__contact-text">+56 9 XXXX XXXX<br>(Reemplazar con número real)</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:15px;height:15px;"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            <span class="footer__contact-text">@murta.atelier</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2025 Murta Atelier. Todos los derechos reservados.</p>
+      <div class="footer__bottom-links">
+        <a href="#inicio">Volver arriba</a>
+        <a href="#" data-wa="Hola Murta!">WhatsApp</a>
+        <a href="https://instagram.com/murta.atelier" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
